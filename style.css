@@ -7,6 +7,8 @@ html {
 }
 
 body {
+    color: #243746;
+    background-color: #d0ecfc;
     margin: 0;
     padding: 0;
 }
@@ -16,7 +18,7 @@ body {
     width: 100%;
     position: sticky;
     top: 0px;
-    background-color: gray;
+    background-color: #18324B;
     z-index: 1000;
 }
 
@@ -26,6 +28,20 @@ body {
     justify-content: space-between;
     width: 100%;
     height: 100%;
+}
+
+#navbar-name {
+    margin-left: 10px;
+}
+
+#navbar-name a {
+    text-decoration: none;
+    color: #fafafa;
+    transition: 0.2s;
+}
+
+#navbar-name a:hover {
+    color: #4fc7e4;
 }
 
 #navbar nav ul {
@@ -38,18 +54,29 @@ body {
 
 #navbar nav ul li a {
     display: block;
-    color: black;
+    color: #d0ecfc;
     padding: 0 16px;
     text-decoration: none;
     text-transform: uppercase;
     line-height: 65px;
+    border-radius: 10px;
 
-    transition: 1s;
+    transition: 0.1s;
+}
+
+#navbar nav ul li a:hover {
+    background-color: #31566F;
+    transition: 0.1s;
+}
+
+#navbar nav ul li a:active {
+    background-color: #102638;
+    color: #F7FAFC;
 }
 
 /* ======= HERO IMAGE ======= */
 #container-hero {
-    background-image: url(https://pxdrop.online/raw/dc00c5i81qec73aqvb50);
+    background-image: url(IMAGE/Slide1.png);
     height: 100vh;
     background-repeat: no-repeat;
     background-size: cover;
@@ -64,14 +91,15 @@ body {
 }
 
 #graph {
-    background-color: antiquewhite;
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
     width: 90%;
     display: flex;
     flex-direction: column;
     align-items: center;
     border-radius: 10px;
     padding: 10px;
-    scroll-margin-top: 200px;
+    scroll-margin-top: 120px;
 }
 
 #graph p {
@@ -95,7 +123,7 @@ body {
     padding-left: 20px;
     margin-left: 80px;
     /* border-radius: 0 10px 10px 0; */
-    border-left: 5px solid blue;
+    border-left: 5px solid #2A7F82;
 }
 
 #dasar-container {
@@ -105,7 +133,8 @@ body {
 }
 
 #dasar-graph {
-    background-color: antiquewhite;
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
     height: 200px;
     width: 90%;
     display: flex;
@@ -115,23 +144,23 @@ body {
 }
 
 .dasar {
-    background-color: darkseagreen;
+    background-color: #DCEBE8;
     margin: 0 15px 0 15px;
     width: 30%;
     height: 70%;
     display: flex;
     justify-content: center;
-    border: 2px solid darkgreen;
+    border: 2px solid #397C78;
     border-radius: 10px;
 }
 
 #dasar-notasi {
-    background-color: darkseagreen;
+    background-color: #DCEBE8;
     margin: 0 15px 0 15px;
     height: 70%;
     width: 20%;
     text-align: center;
-    border: 2px solid darkgreen;
+    border: 2px solid #397C78;
     border-radius: 10px;
 }
 
@@ -180,7 +209,8 @@ body {
 
 /* ======= ISTILAH GRAPH ======= */
 #istilah-dasar-graph {
-    background-color: antiquewhite;
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
     width: 90%;
     margin: auto;
     display: flex;
@@ -191,7 +221,7 @@ body {
 }
 
 .istilah-container {
-    background-color: darkseagreen;
+    background-color: #DCEBE8;
     width: 25%;
     display: flex;
     flex-direction: column;
@@ -199,7 +229,7 @@ body {
     margin: 0 15px 0 15px;
     padding: 5px;
     border-radius: 10px;
-    border: 2px solid darkgreen;
+    border: 2px solid #397C78;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
@@ -237,7 +267,8 @@ body {
 #jenis-graph {
     margin: auto;
     padding: 35px;
-    background-color: antiquewhite;
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
     width: 90%;
     height: 300px;
     display: flex;
@@ -247,24 +278,24 @@ body {
 }
 
 .jenis-content {
-    background-color: darkseagreen;
+    background-color: #DCEBE8;
     display: flex;
     flex-direction: column;
     margin: 0 15px 0 15px;
     width: 33%;
     height: 100%;
-    border-right: 2px solid darkgreen;
-    border-left: 2px solid darkgreen;
-    border-bottom: 2px solid darkgreen;
+    border-right: 2px solid #397C78;
+    border-left: 2px solid #397C78;
+    border-bottom: 2px solid #397C78;
     display: flex;
     border-radius: 10px;
 }
 
 .jenis-atas {
-    background-color: darkseagreen;
-    background-color: rgba(47, 79, 79, 0.682);
-    border-top: 2px solid darkgreen;
-    color: whitesmoke;
+    background-color: #DCEBE8;
+    background-color: #243746;
+    border-top: 2px solid #397C78;
+    color: #F7FAFC;
     text-align: center;
     border-radius: 10px 10px 0 0;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
@@ -298,7 +329,7 @@ body {
 }
 
 .garis {
-    background-color: darkgreen;
+    background-color: #286B68;
     opacity: 0.4;
     width: 1%;
     height: 75%;
@@ -323,11 +354,13 @@ body {
 
 /* ======= REPRESENTASI ======= */
 #representasi {
-    background-color: antiquewhite;
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
     width: 90%;
     margin: auto;
     display: flex;
     justify-content: center;
+    border-radius: 10px;
     padding: 35px;
 }
 
@@ -335,22 +368,22 @@ body {
     margin: 0 15px 0 15px;
     width: 50%;
     height: 250px;
-    background-color: darkseagreen;
-    border-right: 2px solid darkgreen;
-    border-left: 2px solid darkgreen;
-    border-bottom: 2px solid darkgreen;
+    background-color: #DCEBE8;
+    border-right: 2px solid #397C78;
+    border-left: 2px solid #397C78;
+    border-bottom: 2px solid #397C78;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
 }
 
 .representasi-atas {
-    background-color: darkseagreen;
-    background-color: rgba(47, 79, 79, 0.682);
+    background-color: #DCEBE8;
+    background-color: #243746;
     border-radius: 10px 10px 0 0;
     text-align: center;
-    color: whitesmoke;
-    border-top: 2px solid darkgreen;
+    color: #F7FAFC;
+    border-top: 2px solid #397C78;
     height: 20%;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-transform: uppercase;
@@ -411,10 +444,677 @@ body {
 }
 
 .garis2 {
-    background-color: darkgreen;
+    background-color: #286B68;
     opacity: 0.4;
     width: 4px;
     height: 75%;
     border-radius: 1px;
     align-self: center;
+}
+
+
+
+/* ======= MULTIGRAPH ======= */
+#multigraph-container {
+    margin: 15px 0 0 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#multigraph {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    scroll-margin-top: 120px;
+}
+
+#multigraph p {
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#multigraph h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* ======= PENGERTIAN MULTIGRAPH ======= */
+#pengertian-multigraph {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.multi-container {
+    margin: 0 15px 0 15px;
+    width: 50%;
+    background-color: #DCEBE8;
+    border-right: 2px solid #397C78;
+    border-left: 2px solid #397C78;
+    border-bottom: 2px solid #397C78;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.multi-atas {
+    background-color: #DCEBE8;
+    background-color: #243746;
+    border-top: 2px solid #397C78;
+    border-radius: 10px 10px 0 0;
+    color: #F7FAFC;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: large;
+}
+
+.multi-atas p {
+    margin: 10px 0;
+}
+
+.multi-bawah {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.multi-kiri {
+    width: 45%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.multi-kiri img {
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+}
+
+.multi-kanan {
+    width: 55%;
+    padding: 20px;
+    text-align: justify;
+}
+
+.multi-kanan p {
+    margin: 0;
+}
+
+.garis3 {
+    background-color: #286B68;
+    opacity: 0.4;
+    width: 3px;
+    align-self: stretch;
+    margin: 20px 0;
+    border-radius: 1px;
+}
+
+/* ======= PERBEDAAN SIMPLE GRAPH DAN MULTIGRAPH ======= */
+#perbedaan-graph {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.tabel-perbedaan {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.tabel-perbedaan th {
+    background-color: #DCEBE8;
+    background-color: #243746;
+    color: #F7FAFC;
+    border: 2px solid #397C78;
+    padding: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: uppercase;
+    font-size: large;
+}
+
+.tabel-perbedaan td {
+    background-color: #DCEBE8;
+    border: 2px solid #397C78;
+    padding: 12px 15px;
+    width: 40%;
+}
+
+.tabel-perbedaan td:first-child {
+    width: 20%;
+}
+
+.gambar-perbedaan {
+    height: 110px;
+    width: auto;
+    max-width: 100%;
+}
+
+/* ======= REPRESENTASI MULTIGRAPH ======= */
+#representasi-multigraph {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+#representasi-multigraph .multi-kiri span {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 2;
+}
+
+/* tabel matriks (dipakai juga pada sesi CONTOH SOAL) */
+.tabel-matriks {
+    border-collapse: collapse;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.tabel-matriks th, .tabel-matriks td {
+    border: 2px solid black;
+    width: 38px;
+    height: 38px;
+}
+
+.tabel-matriks .sisi-ganda {
+    background-color: #F3D9A4;
+}
+
+.tabel-matriks-kecil th, .tabel-matriks-kecil td {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+}
+
+/* ======= PENERAPAN ======= */
+#penerapan-container {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.penerapan:first-child {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.penerapan img {
+    width: 22%;
+    min-width: 150px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: #DCEBE8;
+    border: 2px solid #397C78;
+    border-radius: 10px;
+}
+
+.penerapan p {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* ======= CONTOH SOAL ======= */
+#contoh-soal-container {
+    margin: 15px 0 0 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#contoh-soal {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    scroll-margin-top: 120px;
+}
+
+#contoh-soal p {
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#contoh-soal h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* ======= SOAL (GRAPH & MULTIGRAPH) ======= */
+.soal-grup {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    border-radius: 10px;
+}
+
+.soal-card {
+    width: calc(50% - 15px);
+    min-width: 320px;
+    background-color: #DCEBE8;
+    border-right: 2px solid #397C78;
+    border-left: 2px solid #397C78;
+    border-bottom: 2px solid #397C78;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.soal-atas {
+    background-color: #DCEBE8;
+    background-color: #243746;
+    border-top: 2px solid #397C78;
+    border-radius: 10px 10px 0 0;
+    color: #F7FAFC;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: large;
+}
+
+.soal-atas p {
+    margin: 10px 0;
+}
+
+.soal-bawah {
+    padding: 15px 20px 20px 20px;
+}
+
+.soal-teks {
+    margin: 0 0 15px 5px;
+    text-align: justify;
+}
+
+.soal-gambar {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: rgba(255, 255, 255, 0.78);
+    border-radius: 10px;
+}
+
+.soal-gambar img {
+    max-width: 100%;
+    height: auto;
+}
+
+.soal-img-kecil {
+    width: 160px;
+}
+
+.soal-img {
+    width: 280px;
+}
+
+.soal-img-lebar {
+    width: 100%;
+}
+
+.soal-jawaban summary {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #243746;
+    color: #F7FAFC;
+    border-radius: 6px;
+    cursor: pointer;
+    list-style: none;
+    font-weight: bold;
+    user-select: none;
+}
+
+.soal-jawaban summary:hover {
+    background-color: #286B68;
+}
+
+.soal-jawaban[open] summary {
+    background-color: #286B68;
+}
+
+.jawaban-isi {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    border: 2px solid #397C78;
+    border-radius: 8px;
+}
+
+.jawaban-isi p {
+    margin: 6px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.jawaban-isi .rumus {
+    padding: 8px 12px;
+    background-color: #F8FAFC;
+    border-radius: 6px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    overflow-x: auto;
+}
+
+.jawaban-isi .tabel-matriks {
+    margin: 8px 0 12px 0;
+}
+
+/* ======= VIDEO PEMBELAJARAN ======= */
+#video-container {
+    margin: 15px 0 0 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#video-pembelajaran {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    scroll-margin-top: 120px;
+}
+
+#video-pembelajaran p {
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#video-pembelajaran h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* ======= VIDEO KELOMPOK ======= */
+#video-kelompok {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.video-card {
+    width: 100%;
+    max-width: 760px;
+    background-color: #DCEBE8;
+    border-right: 2px solid #397C78;
+    border-left: 2px solid #397C78;
+    border-bottom: 2px solid #397C78;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.video-atas {
+    background-color: #DCEBE8;
+    background-color: #243746;
+    border-top: 2px solid #397C78;
+    border-radius: 10px 10px 0 0;
+    color: #F7FAFC;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: large;
+}
+
+.video-atas p {
+    margin: 10px 0;
+}
+
+.video-bawah {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #243746;
+    border: 2px solid #397C78;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background-color: #243746;
+}
+
+/* ======= VIDEO LANJUTAN ======= */
+#video-lanjutan {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.video-link {
+    flex: 1 1 260px;
+    max-width: 380px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #DCEBE8;
+    border: 2px solid #397C78;
+    border-radius: 10px;
+    color: #243746;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.video-link:hover {
+    background-color: #C7DED9;
+}
+
+.video-link-ikon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #243746;
+    color: #F7FAFC;
+    border-radius: 50%;
+}
+
+.video-link-judul {
+    margin: 0 0 4px 0;
+    font-weight: bold;
+}
+
+.video-link-info {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ======= LATIHAN ======= */
+#latihan-container {
+    margin: 15px 0 0 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#latihan {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    scroll-margin-top: 120px;
+}
+
+#latihan p {
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#latihan h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* ======= REFERENSI ======= */
+#referensi {
+    background-color: #F1F5F8;
+    box-shadow: 0 0 15px -10px black;
+    width: 90%;
+    margin: auto;
+    padding: 25px 35px;
+    border-radius: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#referensi ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+#referensi li {
+    margin: 8px 0;
+    word-break: break-all;
+}
+
+#referensi a {
+    color: #286B68;
+}
+
+/* ======= FOOTER ======= */
+footer {
+    margin-top: 40px;
+    padding: 25px 20px;
+    background-color: #142B3D;
+    color: #F7FAFC;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+footer p {
+    margin: 0;
+}
+
+#footer-copyright {
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#footer-copyright .logo-copyright {
+    margin-right: 4px;
+}
+
+#footer-anggota {
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+
+#footer-matkul {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* ======= RESPONSIF (SESI BARU) ======= */
+@media (max-width: 900px) {
+    /* MULTIGRAPH : kartu disusun ke bawah */
+    #pengertian-multigraph, #representasi-multigraph {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .multi-container {
+        width: 100%;
+        margin: 0;
+    }
+
+    /* PERBEDAAN : tabel boleh digeser ke samping */
+    #perbedaan-graph {
+        overflow-x: auto;
+    }
+
+    .tabel-perbedaan {
+        min-width: 560px;
+    }
+
+    /* CONTOH SOAL : satu kartu per baris */
+    .soal-card {
+        width: 100%;
+    }
+
+    /* FOOTER dan kuis lebih rapat */
+    #kuis-container, .soal-grup, #video-kelompok, #video-lanjutan {
+        padding: 20px;
+    }
 }

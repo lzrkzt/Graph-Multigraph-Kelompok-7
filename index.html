@@ -8,259 +8,825 @@
 </head>
 <body>
 
-    <div id="container-navbar">
+    <!-- ============================ HEADER ============================ -->
+    <!-- =============== NAVIGATION BAR =============== -->
+    <header id="container-navbar">
         <div id="navbar">
 
             <div id="navbar-name">
-                <h2>MATEMATIKA DISKRIT</h2>
+                <h2><a href="#">MATEMATIKA DISKRIT</a></h2>
             </div>
 
             <nav>
                 <ul>
                     <li><a href="#">Beranda</a></li>
                     <li><a href="#graph">Graph</a></li>
-                    <li><a href="">Multigraph</a></li>
-                    <li><a href="">Contoh Soal</a></li>
-                    <li><a href="">Video Pembelajaran</a></li>
-                    <li><a href="">Latihan</a></li>
+                    <li><a href="#multigraph">Multigraph</a></li>
+                    <li><a href="#contoh-soal">Contoh Soal</a></li>
+                    <li><a href="#video-pembelajaran">Video Pembelajaran</a></li>
+                    <li><a href="#latihan">Latihan</a></li>
                 </ul>
             </nav>
 
         </div>
-    </div>
-    
-    <div id="container-hero"></div>
+    </header>
 
-    <div id="graph-container">
-        <div id="graph">
-            <h1>GRAPH</h1>
-            <p>Graph/Graf merupakan representasi suatu permasalahan menggunakan sekumpulan lingkaran. Graf memiliki struktur yang terdiri dari beberapa objek dan hubungan antar pasangan objek-objek tersebut.</p>
-        </div>
-    </div>
+    <!-- ============================ MAIN ============================ -->
+    <main>
+        <!-- ======= HERO IMAGE ======= -->
+        <div id="container-hero"></div>
 
-    <div class="judul-submateri">
-        <h2>Dasar - Dasar Graph</h2>
-    </div>
-    <div id="dasar-container">
-        <div id="dasar-graph">
-            <div class="dasar">
-                <!--  -->
-                <div class="dasar-teks">
-                    <p class="judul-dasar-teks"><ul><li>Vertex (Simpul)</li></ul></p>
-                    <p>Titik atau objek yang terdapat dalam sebuah graph</p>
-                </div>
-                <div class="dasar-foto">
-                    <img src="https://pxdrop.online/raw/dc00e0i81qec73aqvb60" alt="Vertex" id="vertex">
-                </div>
-                <!--  -->
-            </div>
-    
-            <div class="dasar">
-                <!--  -->
-                <div class="dasar-teks">
-                    <p class="judul-dasar-teks"><ul><li>Edge (Sisi)</li></ul></p>
-                    <p>Garis yang menghubungkan dua simpul</p>
-                </div>
-                <div class="dasar-foto">
-                    <img src="https://pxdrop.online/raw/dc00e6a81qec73aqvb70" alt="Edge" id="edge">
-                </div>
-                <!--  -->
-            </div>
-            
-            <div id="dasar-notasi">
-                <!--  -->
-                <div id="notasi">
-                    <p>Notasi Umum : </p>
-                    <h2>G = (V, E)</h2>
-                </div>
-                <!--  -->
-            </div>
-        </div>
-    </div>
-    
-    <div class="judul-submateri">
-        <h2>Istilah Dasar Pada Graph</h2>
-    </div>
-    <div id="istilah-dasar-graph">
-        <!--  -->
-        <div class="istilah-container">
-            <div class="istilah-atas">
-                <img src="https://pxdrop.online/raw/dc00e6a81qec73aqvb70" alt="Adjacent" id="bertetangga">
-                <p>Adjacent (Bertetangga)</p>
-            </div>
-            <div class="istilah-bawah">
-                <p>Dua simpul dikatakan bertetangga jika dihubungkan langsung oleh sebuah sisi</p>
-            </div>
-        </div>
-        <!--  -->
-        <div class="istilah-container">
-            <div class="istilah-atas">
-                <img src="https://pxdrop.online/raw/dc00v7a81qec73aqvb8g" alt="Incident" id="bersisian">
-                <p>Incident (Bersisian)</p>
-            </div>
-            <div class="istilah-bawah">
-                <p>Sebuah sisi bersisian dengan simpul yang terhubung</p>
-            </div>
-        </div>
-        <!--  -->
-        <div class="istilah-container">
-            <div class="istilah-atas">
-                <img src="https://pxdrop.online/raw/dc012r281qec73aqvb9g" alt="Degree" id="degree">
-                <p>Degree (Derajat)</p>
-            </div>
-            <div class="istilah-bawah">
-                <p>Jumlah sisi yang terhubung pada suatu simpul</p>
-            </div>
-        </div>
-        <!--  -->
-        <div class="istilah-container">
-            <div class="istilah-atas">
-                <img src="https://pxdrop.online/raw/dc018li81qec73aqvbb0" alt="Loop" id="loop">
-                <p>Loop (Gelang)</p>
-            </div>
-            <div class="istilah-bawah">
-                <p>Sisi yang menghubungkan suatu simpul dengan dirinya sendiri</p>
-            </div>
-        </div>
-        <!--  -->
-    </div>
-    
-    <div class="judul-submateri">
-        <h2>Jenis - jenis Graph</h2>
-    </div>
-    <div id="jenis-graph">
-        <!--  -->
-        <div class="jenis-content">
-            <div class="jenis-atas">
-                <p>Simple Graph</p>
-            </div>
-            <div class="jenis-bawah">
-                <div class="jenis-kiri">
-                    <img src="https://pxdrop.online/raw/dc0gkha81qec73aqvc60" alt="Simple graph" id="simple-graph">
-                </div>
-                <div class="garis"></div>
-                <div class="jenis-kanan">
-                    <p>Graf sederhana yang tidak mendukung gelang maupun sisi ganda.</p>
+        <!-- ============================ GRAPH ============================ -->
+        <section>
+            <div id="graph-container">
+                <div id="graph">
+                    <h1>GRAPH</h1>
+                    <p>Graph/Graf merupakan representasi suatu permasalahan menggunakan sekumpulan lingkaran. Graf memiliki struktur yang terdiri dari beberapa objek dan hubungan antar pasangan objek-objek tersebut.</p>
                 </div>
             </div>
-        </div>
-        <!--  -->
-        <div class="jenis-content">
-            <div class="jenis-atas">
-                <p>Multigraph</p>
-            </div>
-            <div class="jenis-bawah">
-                <div class="jenis-kiri">
-                    <img src="https://pxdrop.online/raw/dc0gs1i81qec73aqvc6g" alt="Multigraph">
-                </div>
-                <div class="garis"></div>
-                <div class="jenis-kanan">
-                    <p>Graf yang memiliki lebih dari satu sisi yang menghubungkan pasangan simpul yang sama.</p>
-                </div>
-            </div>
-        </div>
-        <!--  -->
-        <div class="jenis-content">
-            <div class="jenis-atas">
-                <p>Pseudograph</p>
-            </div>
-            <div class="jenis-bawah">
-                <div class="jenis-kiri">
-                    <img src="https://pxdrop.online/raw/dc0h1ea81qec73aqvc7g" alt="Pseudograph" id="pseudograph">
-                </div>
-                <div class="garis"></div>
-                <div class="jenis-kanan">
-                    <p>Multigraph yang mengandung gelang (loop).</p>
-                </div>
-            </div>
-        </div>
-        <!--  -->
-    </div>
-    
-    <div class="judul-submateri">
-        <h2>Representasi Graph</h2>
-    </div>
-    <div id="representasi">
-        <!--  -->
-        <div class="representasi-container">
-            <div class="representasi-atas">
-                <p>Matriks ketetanggaan (Adjacency Matrix)</p>
-            </div>
-            <div class="representasi-bawah">
-                <div class="representasi-kiri">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th></th>
-                                <th>A</th>
-                                <th>B</th>
-                                <th>C</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><b>A</b></td>
-                                <td>0</td>
-                                <td>1</td>
-                                <td>1</td>
-                            </tr>
-                            <tr>
-                                <td><b>B</b></td>
-                                <td>1</td>
-                                <td>0</td>
-                                <td>1</td>
-                            </tr>
-                            <tr>
-                                <td><b>C</b></td>
-                                <td>1</td>
-                                <td>1</td>
-                                <td>0</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div class="garis2"></div>
-                <div class="representasi-kanan">
-                    <p>Angka 1 menunjukkan adanya hubungan, angka 0 menunjukkan tidak ada hubungan.</p>
-                </div>
-            </div>
-        </div>
-        <!--  -->
-        <div class="representasi-container">
-            <div class="representasi-atas">
-                <p>Daftar ketetanggaan (Adjacency List)</p>
-            </div>
-            <div class="representasi-bawah">
-                <div class="representasi-kiri">
-                    <span>A : B, C</span>
-                    <span>B : A, C</span>
-                    <span>C : A, B</span>
-                    <!-- <img src="https://pxdrop.online/raw/dc0p14q81qec73aqvcr0" alt="Adjacency List"> -->
-                </div>
-                <div class="garis2"></div>
-                <div class="representasi-kanan">
-                    <p>Setiap simpul dicatat simpul lain yang terbuhung dengannya</p>
-                </div>
-            </div>
-        </div>
-        <!--  -->
-    </div>
+        </section>
 
-    <div class="judul-submateri">
-        <h2>Penerapan dalam kehidupan sehari-hari</h2>
-    </div>
-    <div id="penerapan-container">
-        <div class="penerapan">
-            <img src="" alt="contoh1">
-            <img src="" alt="contoh2">
-            <img src="" alt="contoh3">
-            <img src="" alt="contoh4">
-        </div>
-        <div class="penerapan">
-            <p>Beberapa contoh penerapan Graph dalam kehidupan sehari-hari</p>
-        </div>
-    </div>
-    
-    
+        <!-- =============== DASAR GRAPH =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Dasar - Dasar Graph</h2>
+            </div>
+            <div id="dasar-container">
+                <div id="dasar-graph">
+                    <div class="dasar">
+                        <!--  -->
+                        <div class="dasar-teks">
+                            <p class="judul-dasar-teks"><ul><li>Vertex (Simpul)</li></ul></p>
+                            <p>Titik atau objek yang terdapat dalam sebuah graph</p>
+                        </div>
+                        <div class="dasar-foto">
+                            <img src="IMAGE/Vertex.png" alt="Vertex" id="vertex">
+                        </div>
+                        <!--  -->
+                    </div>
+
+                    <div class="dasar">
+                        <!--  -->
+                        <div class="dasar-teks">
+                            <p class="judul-dasar-teks"><ul><li>Edge (Sisi)</li></ul></p>
+                            <p>Garis yang menghubungkan dua simpul</p>
+                        </div>
+                        <div class="dasar-foto">
+                            <img src="IMAGE/Edge.png" alt="Edge" id="edge">
+                        </div>
+                        <!--  -->
+                    </div>
+
+                    <div id="dasar-notasi">
+                        <!--  -->
+                        <div id="notasi">
+                            <p>Notasi Umum : </p>
+                            <h2>G = (V, E)</h2>
+                        </div>
+                        <!--  -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============== ISTILAH DASAR GRAPH =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Istilah Dasar Pada Graph</h2>
+            </div>
+            <div id="istilah-dasar-graph">
+                <!--  -->
+                <div class="istilah-container">
+                    <div class="istilah-atas">
+                        <img src="IMAGE/Edge.png" alt="Adjacent" id="bertetangga">
+                        <p>Adjacent (Bertetangga)</p>
+                    </div>
+                    <div class="istilah-bawah">
+                        <p>Dua simpul dikatakan bertetangga jika dihubungkan langsung oleh sebuah sisi</p>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="istilah-container">
+                    <div class="istilah-atas">
+                        <img src="IMAGE/Bertetangga.png" alt="Incident" id="bersisian">
+                        <p>Incident (Bersisian)</p>
+                    </div>
+                    <div class="istilah-bawah">
+                        <p>Sebuah sisi bersisian dengan simpul yang terhubung</p>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="istilah-container">
+                    <div class="istilah-atas">
+                        <img src="IMAGE/degree.drawio.png" alt="Degree" id="degree">
+                        <p>Degree (Derajat)</p>
+                    </div>
+                    <div class="istilah-bawah">
+                        <p>Jumlah sisi yang terhubung pada suatu simpul</p>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="istilah-container">
+                    <div class="istilah-atas">
+                        <img src="IMAGE/loop.drawio.png" alt="Loop" id="loop">
+                        <p>Loop (Gelang)</p>
+                    </div>
+                    <div class="istilah-bawah">
+                        <p>Sisi yang menghubungkan suatu simpul dengan dirinya sendiri</p>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+        </section>
+
+        <!-- =============== JENIS GRAPH =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Jenis - jenis Graph</h2>
+            </div>
+            <div id="jenis-graph">
+                <!--  -->
+                <div class="jenis-content">
+                    <div class="jenis-atas">
+                        <p>Simple Graph</p>
+                    </div>
+                    <div class="jenis-bawah">
+                        <div class="jenis-kiri">
+                            <img src="IMAGE/Simple graph.drawio.png" alt="Simple graph" id="simple-graph">
+                        </div>
+                        <div class="garis"></div>
+                        <div class="jenis-kanan">
+                            <p>Graf sederhana yang tidak mendukung gelang maupun sisi ganda.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="jenis-content">
+                    <div class="jenis-atas">
+                        <p>Multigraph</p>
+                    </div>
+                    <div class="jenis-bawah">
+                        <div class="jenis-kiri">
+                            <img src="IMAGE/multigraph.drawio.png" alt="Multigraph">
+                        </div>
+                        <div class="garis"></div>
+                        <div class="jenis-kanan">
+                            <p>Graf yang memiliki lebih dari satu sisi yang menghubungkan pasangan simpul yang sama.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="jenis-content">
+                    <div class="jenis-atas">
+                        <p>Pseudograph</p>
+                    </div>
+                    <div class="jenis-bawah">
+                        <div class="jenis-kiri">
+                            <img src="IMAGE/pseudograph.png" alt="Pseudograph" id="pseudograph">
+                        </div>
+                        <div class="garis"></div>
+                        <div class="jenis-kanan">
+                            <p>Multigraph yang mengandung gelang (loop).</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+        </section>
+
+        <!-- =============== REPRESENTASI GRAPH =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Representasi Graph</h2>
+            </div>
+            <div id="representasi">
+                <!--  -->
+                <div class="representasi-container">
+                    <div class="representasi-atas">
+                        <p>Matriks ketetanggaan (Adjacency Matrix)</p>
+                    </div>
+                    <div class="representasi-bawah">
+                        <div class="representasi-kiri">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>A</th>
+                                        <th>B</th>
+                                        <th>C</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><b>A</b></td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td><b>B</b></td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td><b>C</b></td>
+                                        <td>1</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="garis2"></div>
+                        <div class="representasi-kanan">
+                            <p>Angka 1 menunjukkan adanya hubungan, angka 0 menunjukkan tidak ada hubungan.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="representasi-container">
+                    <div class="representasi-atas">
+                        <p>Daftar ketetanggaan (Adjacency List)</p>
+                    </div>
+                    <div class="representasi-bawah">
+                        <div class="representasi-kiri">
+                            <span>A : B, C</span>
+                            <span>B : A, C</span>
+                            <span>C : A, B</span>
+                            <!-- <img src="https://pxdrop.online/raw/dc0p14q81qec73aqvcr0" alt="Adjacency List"> -->
+                        </div>
+                        <div class="garis2"></div>
+                        <div class="representasi-kanan">
+                            <p>Setiap simpul dicatat simpul lain yang terbuhung dengannya</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+        </section>
+
+        
+        <!-- ============================ MULTIGRAPH ============================ -->
+        <section>
+            <div id="multigraph-container">
+                <div id="multigraph">
+                    <h1>MULTIGRAPH</h1>
+                    <p>Multigraph/Graf Ganda merupakan graf tak sederhana yang memungkinkan terdapat lebih dari satu sisi yang menghubungkan pasangan simpul yang sama.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- =============== PENGERTIAN MULTIGRAPH =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Pengertian Multigraph</h2>
+            </div>
+            <div id="pengertian-multigraph">
+                <!--  -->
+                <div class="multi-container">
+                    <div class="multi-atas">
+                        <p>Multigraph</p>
+                    </div>
+                    <div class="multi-bawah">
+                        <div class="multi-kiri">
+                            <img src="IMAGE/multigraph-ab.png" alt="Multigraph: simpul A dan B dihubungkan oleh sisi e1, e2, dan e3">
+                        </div>
+                        <div class="garis3"></div>
+                        <div class="multi-kanan">
+                            <p>A dan B merupakan simpul, dan terdapat 3 sisi yang menghubungkan A dan B yaitu e<sub>1</sub>, e<sub>2</sub>, dan e<sub>3</sub>. Inilah yang membedakan antara Graph dan Multigraph.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="multi-container">
+                    <div class="multi-atas">
+                        <p>Multiple Edge</p>
+                    </div>
+                    <div class="multi-bawah">
+                        <div class="multi-kiri">
+                            <img src="IMAGE/multigraph-abcd.png" alt="Multigraph dengan simpul A, B, C, D dan sisi ganda pada A-B serta A-C">
+                        </div>
+                        <div class="garis3"></div>
+                        <div class="multi-kanan">
+                            <p>Dua simpul yang dihubungkan oleh dua sisi atau lebih disebut <i>Multiple Edge</i> (sisi ganda). Pada gambar, A dan B dihubungkan 2 sisi, begitu juga A dan C.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============== PERBEDAAN =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Perbedaan Simple Graph dan Multigraph</h2>
+            </div>
+            <div id="perbedaan-graph">
+                <table class="tabel-perbedaan">
+                    <thead>
+                        <tr>
+                            <th>Perbedaan</th>
+                            <th>Simple Graph</th>
+                            <th>Multigraph</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>Sisi antar simpul</b></td>
+                            <td>Hanya memiliki 1 sisi dalam hubungan antar simpul</td>
+                            <td>Memiliki lebih dari 1 sisi dalam hubungan antar simpul</td>
+                        </tr>
+                        <tr>
+                            <td><b>Struktur</b></td>
+                            <td>Strukturnya lebih sederhana</td>
+                            <td>Dapat merepresentasikan hubungan yang lebih kompleks</td>
+                        </tr>
+                        <tr>
+                            <td><b>Isi matriks ketetanggaan</b></td>
+                            <td>Hanya angka 0 dan 1</td>
+                            <td>Bisa 0, 1, 2, 3, dan seterusnya (sesuai jumlah sisi)</td>
+                        </tr>
+                        <tr>
+                            <td><b>Contoh</b></td>
+                            <td><img src="IMAGE/Simple graph.drawio.png" alt="Contoh simple graph" class="gambar-perbedaan"></td>
+                            <td><img src="IMAGE/multigraph-ab.png" alt="Contoh multigraph" class="gambar-perbedaan"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <!-- =============== REPRESENTASI MULTIGRAPH =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Representasi Multigraph</h2>
+            </div>
+            <div id="representasi-multigraph">
+                <!--  -->
+                <div class="multi-container">
+                    <div class="multi-atas">
+                        <p>Matriks ketetanggaan</p>
+                    </div>
+                    <div class="multi-bawah">
+                        <div class="multi-kiri">
+                            <table class="tabel-matriks">
+                                <thead>
+                                    <tr>
+                                        <th></th>
+                                        <th>A</th>
+                                        <th>B</th>
+                                        <th>C</th>
+                                        <th>D</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><b>A</b></td>
+                                        <td>0</td>
+                                        <td class="sisi-ganda">2</td>
+                                        <td class="sisi-ganda">2</td>
+                                        <td>0</td>
+                                    </tr>
+                                    <tr>
+                                        <td><b>B</b></td>
+                                        <td class="sisi-ganda">2</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td><b>C</b></td>
+                                        <td class="sisi-ganda">2</td>
+                                        <td>0</td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                    </tr>
+                                    <tr>
+                                        <td><b>D</b></td>
+                                        <td>0</td>
+                                        <td>1</td>
+                                        <td>1</td>
+                                        <td>0</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="garis3"></div>
+                        <div class="multi-kanan">
+                            <p>Pada multigraph, angka dalam matriks menunjukkan jumlah sisi yang menghubungkan dua simpul. <br> Contohnya : <br>A dan B bernilai 2 karena dihubungkan 2 sisi. Angka 0 menunjukkan tidak ada hubungan.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="multi-container">
+                    <div class="multi-atas">
+                        <p>Daftar ketetanggaan</p>
+                    </div>
+                    <div class="multi-bawah">
+                        <div class="multi-kiri">
+                            <span>A : B (2), C (2)</span>
+                            <span>B : A (2), D (1)</span>
+                            <span>C : A (2), D (1)</span>
+                            <span>D : B (1), C (1)</span>
+                        </div>
+                        <div class="garis3"></div>
+                        <div class="multi-kanan">
+                            <p>Setiap simpul dicatat bersama simpul tetangganya. Angka dalam kurung menunjukkan jumlah sisi yang menghubungkan keduanya.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============== PENERAPAN =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Penerapan dalam kehidupan sehari-hari</h2>
+            </div>
+            <div id="penerapan-container">
+                <div class="penerapan">
+                    <img src="" alt="contoh1">
+                    <img src="" alt="contoh2">
+                    <img src="" alt="contoh3">
+                    <img src="" alt="contoh4">
+                </div>
+                <div class="penerapan">
+                    <p>Beberapa contoh penerapan Graph dalam kehidupan sehari-hari</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================ CONTOH SOAL ============================ -->
+        <section>
+            <div id="contoh-soal-container">
+                <div id="contoh-soal">
+                    <h1>CONTOH SOAL</h1>
+                    <p>Berikut merupakan contoh soal dari Graph dan Multigraph disertai jawabannya.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- =============== ISI SOAL =============== -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Soal tentang Graph</h2>
+            </div>
+            <div class="soal-grup">
+                <!-- Soal 1 -->
+                <div class="soal-card">
+                    <div class="soal-atas">
+                        <p>Soal 1</p>
+                    </div>
+                    <div class="soal-bawah">
+                        <p class="soal-teks">Tentukan jumlah vertex dan edge pada graf di bawah ini, lalu tuliskan bentuk umumnya!</p>
+                        <div class="soal-gambar">
+                            <img src="IMAGE/graf-soal1.png" alt="soal-1" class="soal-img">
+                        </div>
+                        <details class="soal-jawaban">
+                            <summary>Jawaban</summary>
+                            <div class="jawaban-isi">
+                                <p><b>Vertex</b> : V = {1, 2, 3, 4, 5}, sehingga jumlah vertex = <b>5</b></p>
+                                <p><b>Edge</b> : E = {(1,2), (1,5), (2,3), (3,4), (3,5), (4,5)}, sehingga jumlah edge = <b>6</b></p>
+                                <p><b>Bentuk umum</b> :</p>
+                                <p class="rumus">G = ( {1,2,3,4,5} , {(1,2), (1,5), (2,3), (3,4), (3,5), (4,5)} )</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <!-- Soal 2 -->
+                <div class="soal-card">
+                    <div class="soal-atas">
+                        <p>Soal 2</p>
+                    </div>
+                    <div class="soal-bawah">
+                        <p class="soal-teks">Berapa degree dari masing-masing simpul pada graf di bawah ini?</p>
+                        <div class="soal-gambar">
+                            <img src="IMAGE/graf-degree.png" alt="soal-2" class="soal-img">
+                        </div>
+                        <details class="soal-jawaban">
+                            <summary>Jawaban</summary>
+                            <div class="jawaban-isi">
+                                <p>Degree A = <b>1</b></p>
+                                <p>Degree B = <b>1</b></p>
+                                <p>Degree C = <b>4</b></p>
+                                <p>Degree D = <b>1</b></p>
+                                <p>Degree E = <b>1</b></p>
+                                <p>Degree C = 4 karena terdapat empat edge yang terhubung dengan simpul C (edge 1, 2, 3, dan 4), sedangkan simpul lainnya masing-masing hanya terhubung dengan satu edge.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <!-- Soal 3 -->
+                <div class="soal-card">
+                    <div class="soal-atas">
+                        <p>Soal 3</p>
+                    </div>
+                    <div class="soal-bawah">
+                        <p class="soal-teks">Gambar di bawah adalah rute pada aplikasi peta. Anggap titik A, B, C, dan D sebagai simpul dan rute utama (biru tua) sebagai sisi. Tentukan jumlah vertex dan edge, lalu tuliskan bentuk umumnya!</p>
+                        <div class="soal-gambar">
+                            <img src="IMAGE/maps-soal.jpg" alt="soal-3" class="soal-img-lebar">
+                        </div>
+                        <details class="soal-jawaban">
+                            <summary>Jawaban</summary>
+                            <div class="jawaban-isi">
+                                <p><b>Vertex</b> : V = {A, B, C, D}, sehingga jumlah vertex = <b>4</b></p>
+                                <p><b>Edge</b> : E = {(A,B), (B,C), (B,C), (C,D), (C,D)}, sehingga jumlah edge = <b>5</b></p>
+                                <p><b>Bentuk umum</b> :</p>
+                                <p class="rumus">G = ( {A,B,C,D} , {(A,B), (B,C), (B,C), (C,D), (C,D)} )</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <!-- Soal 4 -->
+                <div class="soal-card">
+                    <div class="soal-atas">
+                        <p>Soal 4</p>
+                    </div>
+                    <div class="soal-bawah">
+                        <p class="soal-teks">Tuliskan matriks ketetanggaan dan daftar ketetanggaan dari graf dibawah!</p>
+                        <div class="soal-gambar">
+                            <img src="IMAGE/graf-soal1.png" alt="soal-4 class="soal-img-kecil">
+                        </div>
+                        <details class="soal-jawaban">
+                            <summary>Jawaban</summary>
+                            <div class="jawaban-isi">
+                                <p><b>Matriks ketetanggaan</b> :</p>
+                                <table class="tabel-matriks tabel-matriks-kecil">
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th>1</th>
+                                            <th>2</th>
+                                            <th>3</th>
+                                            <th>4</th>
+                                            <th>5</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><b>1</b></td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>2</b></td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                            <td>0</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>3</b></td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>1</td>
+                                        </tr>
+                                        <tr><td><b>4</b></td>
+                                            <td>0</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>5</b></td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p><b>Daftar ketetanggaan</b> :</p>
+                                <p class="rumus">1 : 2, 5<br>2 : 1, 3<br>3 : 2, 4, 5<br>4 : 3, 5<br>5 : 1, 3, 4</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="judul-submateri">
+                <h2>Soal tentang Multigraph</h2>
+            </div>
+            <div class="soal-grup">
+                <!-- Soal 5 -->
+                <div class="soal-card">
+                    <div class="soal-atas">
+                        <p>Soal 5</p>
+                    </div>
+                    <div class="soal-bawah">
+                        <p class="soal-teks">Perhatikan multigraph di bawah ini. Tentukan jumlah vertex dan edge, degree setiap simpul, dan matriks ketetanggaannya!</p>
+                        <div class="soal-gambar">
+                            <img src="IMAGE/multigraph-abcd.png" alt="soal-5" class="soal-img">
+                        </div>
+                        <details class="soal-jawaban">
+                            <summary>Jawaban</summary>
+                            <div class="jawaban-isi">
+                                <p><b>a. </b> V = {A, B, C, D}, jumlah vertex = <b>4</b>.</p>
+                                <p>
+                                    <ul>Sisi : 
+                                        <li>A - B ada 2</li>
+                                        <li>A - C ada 2</li>
+                                        <li>B - D ada 1</li>
+                                        <li>C - D ada 1</li>
+                                        sehingga jumlah edge = 2 + 2 + 1 + 1 = <b>6</b>.</li>
+                                    </ul>
+                                </p>
+                                <p>
+                                    <b>b. </b>
+                                    <ul>
+                                        <li>Degree A = 2 + 2 = <b>4</b></li>
+                                        <li>Degree B = 2 + 1 = <b>3</b></li>
+                                        <li>Degree C = 2 + 1 = <b>3</b></li>
+                                        <li>Degree D = 1 + 1 = <b>2</b></li>
+                                    </ul>
+                                </p>
+                                <p><b>c. </b> Matriks ketetanggaan :</p>
+                                <table class="tabel-matriks tabel-matriks-kecil">
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th>A</th>
+                                            <th>B</th>
+                                            <th>C</th>
+                                            <th>D</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><b>A</b></td>
+                                            <td>0</td>
+                                            <td>2</td>
+                                            <td>2</td>
+                                            <td>0</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>B</b></td>
+                                            <td>2</td>
+                                            <td>0</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>C</b></td>
+                                            <td>2</td>
+                                            <td>0</td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                        </tr>
+                                        <tr>
+                                            <td><b>D</b></td>
+                                            <td>0</td>
+                                            <td>1</td>
+                                            <td>1</td>
+                                            <td>0</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <!-- Soal 6 -->
+                <div class="soal-card">
+                    <div class="soal-atas">
+                        <p>Soal 6</p>
+                    </div>
+                    <div class="soal-bawah">
+                        <p class="soal-teks">Tentukan jenis masing-masing graf di bawah : simple graph, multigraph, atau pseudograph!</p>
+                        <div class="soal-gambar">
+                            <img src="IMAGE/graf-jenis.png" alt="soal-6" class="soal-img-lebar">
+                        </div>
+                        <details class="soal-jawaban">
+                            <summary>Jawaban</summary>
+                            <div class="jawaban-isi">
+                                <p><b>(a) Simple graph</b>, karena tidak mengandung gelang maupun sisi ganda.</p>
+                                <p><b>(b) Multigraph</b>, karena simpul P dan Q dihubungkan oleh 2 sisi (sisi ganda).</p>
+                                <p><b>(c) Pseudograph</b>, karena terdapat gelang (loop) pada simpul X.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================ VIDEO PEMBELAJARAN ============================ -->
+        <section>
+            <div id="video-container">
+                <div id="video-pembelajaran">
+                    <h1>VIDEO PEMBELAJARAN</h1>
+                    <p>Tonton video singkat dari Kelompok 7 untuk memahami Graph dan Multigraph, lalu lanjutkan belajar dengan video pembelajaran lanjutan di bawah.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="judul-submateri">
+                <h2>Video Pembelajaran</h2>
+            </div>
+            <div id="video-kelompok">
+                <div class="video-card">
+                    <div class="video-atas">
+                        <p>Graph & Multigraph</p>
+                    </div>
+                    <div class="video-bawah">
+                        
+                        <div class="video-wrapper">
+                            <iframe src="" title="Video pembelajaran Graph dan Multigraph - Kelompok 7" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="judul-submateri">
+                <h2>Video Pembelajaran Lanjutan</h2>
+            </div>
+            <div id="video-lanjutan">
+                <!-- Video 1 -->
+                <a class="video-link" href="https://youtu.be/7OgJ6lJ8cMk?si=gMieRMCQzorgJQX6" target="_blank" rel="noopener">
+                    <div class="video-link-ikon">&#9654;</div>
+                    <div class="video-link-teks">
+                        <p class="video-link-judul">Konsep Umum Graf</p>
+                        <p class="video-link-info">Tips Pelajar Youwho</p>
+                    </div>
+                </a>
+                <!-- Video 2 -->
+                <a class="video-link" href="https://youtu.be/7x6dc4G-mkY?si=PHKwHbsveTxfhKLo" target="_blank" rel="noopener">
+                    <div class="video-link-ikon">&#9654;</div>
+                    <div class="video-link-teks">
+                        <p class="video-link-judul">Apa itu Graf</p>
+                        <p class="video-link-info">Matematika Diskrit Informatika ITB</p>
+                    </div>
+                </a>
+                <!-- Video 3 -->
+                <a class="video-link" href="" target="_blank" rel="noopener">
+                    <div class="video-link-ikon">&#9654;</div>
+                    <div class="video-link-teks">
+                        <p class="video-link-judul">Judul video lanjutan 3</p>
+                        <p class="video-link-info">Nama channel</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ============================ LATIHAN ============================ -->
+        <section>
+            <div id="latihan-container">
+                <div id="latihan">
+                    <h1>LATIHAN</h1>
+                    <p>Uji pemahamanmu tentang Graph dan Multigraph melalui kuis interaktif berikut.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- ============================ REFERENSI ============================ -->
+        <section>
+            <div class="judul-submateri">
+                <h2>Sumber Referensi</h2>
+            </div>
+            <div id="referensi">
+                <ul>
+                    <li><a href="https://id.scribd.com/document/649764616/Istilah-Istilah-Graf" target="_blank" rel="noopener">https://id.scribd.com/document/649764616/Istilah-Istilah-Graf</a></li>
+                    <li><a href="https://id.scribd.com/doc/266040286/Jenis-Jenis-Graf" target="_blank" rel="noopener">https://id.scribd.com/doc/266040286/Jenis-Jenis-Graf</a></li>
+                    <li><a href="https://terapan-ti.vokasi.unesa.ac.id/post/teori-graf-pengertian-jenis-representasi-dan-algoritma" target="_blank" rel="noopener">https://terapan-ti.vokasi.unesa.ac.id/post/teori-graf-pengertian-jenis-representasi-dan-algoritma</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================ FOOTER ============================ -->
+    <footer>
+        <p id="footer-copyright"><span class="logo-copyright">&copy;</span> Kelompok 7</p>
+        <p id="footer-anggota">Farrel Naufal Saputra &bull; M. Maulidzar &bull; Okta Viola</p>
+        <p id="footer-matkul">Matematika Diskrit &mdash; Graph &amp; Multigraph</p>
+    </footer>
+
+    <script>
+        
+    </script>
+
 </body>
 </html>
