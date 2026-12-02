@@ -1085,36 +1085,3 @@ footer p {
     font-size: 14px;
     opacity: 0.8;
 }
-
-/* ======= RESPONSIF (SESI BARU) ======= */
-@media (max-width: 900px) {
-    /* MULTIGRAPH : kartu disusun ke bawah */
-    #pengertian-multigraph, #representasi-multigraph {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    .multi-container {
-        width: 100%;
-        margin: 0;
-    }
-
-    /* PERBEDAAN : tabel boleh digeser ke samping */
-    #perbedaan-graph {
-        overflow-x: auto;
-    }
-
-    .tabel-perbedaan {
-        min-width: 560px;
-    }
-
-    /* CONTOH SOAL : satu kartu per baris */
-    .soal-card {
-        width: 100%;
-    }
-
-    /* FOOTER dan kuis lebih rapat */
-    #kuis-container, .soal-grup, #video-kelompok, #video-lanjutan {
-        padding: 20px;
-    }
-}
