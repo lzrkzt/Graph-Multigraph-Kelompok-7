@@ -80,6 +80,7 @@ body {
     height: 100vh;
     background-repeat: no-repeat;
     background-size: cover;
+    border-radius: 2px;
 }
 
 /* ======= GRAPH ======= */
@@ -88,6 +89,7 @@ body {
     width: 100%;
     display: flex;
     justify-content: center;
+    margin-top: 50px;
 }
 
 #graph {
